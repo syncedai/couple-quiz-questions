@@ -1,5 +1,6 @@
 {
   "name": "couple-quiz-questions",
+  "mcpName": "app.syncedai/couple-quiz-questions",
   "version": "0.1.0",
   "description": "A tagged deck of original couple quiz questions (would-you-rather, newlywed game, guess my answer) with a seeded random picker and an MCP server.",
   "license": "MIT",
