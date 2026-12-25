@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.syncedai/couple-quiz-questions",
+  "title": "Couple Quiz Questions",
+  "description": "Deals would-you-rather, newlywed-game and guess-my-answer questions from an original offline deck.",
+  "websiteUrl": "https://syncedai.app/",
+  "repository": {
+    "url": "https://github.com/syncedai/couple-quiz-questions",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "couple-quiz-questions",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
