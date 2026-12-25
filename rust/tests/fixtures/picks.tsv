@@ -1,0 +1,236 @@
+4	-	-	friday	wyr-003,nwg-002,gma-007,wyr-036
+4	-	-	7	nwg-042,gma-007,nwg-031,nwg-020
+4	-	-	Zoë 🍍	gma-011,gma-031,nwg-051,nwg-030
+4	-	food	friday	wyr-001,nwg-002,gma-003,wyr-050
+4	-	food	7	nwg-017,gma-002,nwg-006,nwg-005
+4	-	food	Zoë 🍍	gma-003,gma-006,gma-001,nwg-017
+4	-	travel	friday	wyr-003,wyr-041,gma-007,wyr-032
+4	-	travel	7	nwg-012,gma-007,nwg-011,nwg-010
+4	-	travel	Zoë 🍍	gma-007,gma-010,gma-006,nwg-011
+4	-	home	friday	wyr-004,wyr-038,nwg-050,wyr-028
+4	-	home	7	nwg-016,nwg-050,nwg-015,nwg-014
+4	-	home	Zoë 🍍	nwg-050,gma-016,nwg-029,nwg-016
+4	-	romance	friday	wyr-006,wyr-051,gma-019,wyr-024
+4	-	romance	7	nwg-023,gma-011,nwg-022,nwg-021
+4	-	romance	Zoë 🍍	gma-019,gma-022,nwg-034,nwg-023
+4	-	habits	friday	wyr-011,nwg-008,gma-005,wyr-030
+4	-	habits	7	nwg-029,gma-005,nwg-028,nwg-027
+4	-	habits	Zoë 🍍	gma-005,gma-026,nwg-046,nwg-028
+4	-	memories	friday	wyr-024,nwg-020,gma-012,nwg-006
+4	-	memories	7	nwg-036,gma-012,nwg-035,nwg-034
+4	-	memories	Zoë 🍍	gma-024,gma-033,gma-003,nwg-035
+4	-	future	friday	wyr-017,nwg-012,gma-017,wyr-042
+4	-	future	7	nwg-039,gma-017,wyr-017,nwg-038
+4	-	future	Zoë 🍍	gma-017,gma-039,nwg-041,nwg-039
+4	-	silly	friday	wyr-002,nwg-004,gma-016,wyr-046
+4	-	silly	7	nwg-046,gma-016,nwg-044,nwg-042
+4	-	silly	Zoë 🍍	gma-021,gma-043,gma-004,nwg-044
+4	-	money	friday	wyr-010,nwg-011,gma-018,wyr-051
+4	-	money	7	nwg-049,gma-018,nwg-048,wyr-040
+4	-	money	Zoë 🍍	gma-018,gma-048,nwg-050,nwg-049
+4	-	entertainment	friday	wyr-022,nwg-030,gma-034,wyr-030
+4	-	entertainment	7	nwg-053,gma-023,wyr-022,nwg-052
+4	-	entertainment	Zoë 🍍	gma-034,gma-052,gma-023,nwg-053
+4	would-you-rather	-	friday	wyr-001,wyr-020,wyr-039,wyr-014
+4	would-you-rather	-	7	wyr-032,wyr-039,wyr-029,wyr-026
+4	would-you-rather	-	Zoë 🍍	wyr-040,wyr-047,wyr-036,wyr-029
+4	would-you-rather	food	friday	wyr-001,wyr-004,wyr-034,wyr-005
+4	would-you-rather	food	7	wyr-005,wyr-006,wyr-002,wyr-003
+4	would-you-rather	food	Zoë 🍍	wyr-006,wyr-034,wyr-001,wyr-003
+4	would-you-rather	travel	friday	wyr-003,wyr-009,wyr-012,wyr-010
+4	would-you-rather	travel	7	wyr-011,wyr-012,wyr-003,wyr-008
+4	would-you-rather	travel	Zoë 🍍	wyr-012,wyr-032,wyr-003,wyr-008
+4	would-you-rather	home	friday	wyr-004,wyr-016,wyr-036,wyr-013
+4	would-you-rather	home	7	wyr-018,wyr-036,wyr-004,wyr-014
+4	would-you-rather	home	Zoë 🍍	wyr-036,wyr-038,wyr-028,wyr-014
+4	would-you-rather	romance	friday	wyr-006,wyr-021,wyr-024,wyr-012
+4	would-you-rather	romance	7	wyr-022,wyr-024,wyr-023,wyr-019
+4	would-you-rather	romance	Zoë 🍍	wyr-024,wyr-046,wyr-006,wyr-023
+4	would-you-rather	habits	friday	wyr-011,wyr-025,wyr-028,wyr-026
+4	would-you-rather	habits	7	wyr-027,wyr-028,wyr-011,wyr-023
+4	would-you-rather	habits	Zoë 🍍	wyr-028,wyr-029,wyr-011,wyr-023
+4	would-you-rather	memories	friday	wyr-024,wyr-033,wyr-035,wyr-031
+4	would-you-rather	memories	7	wyr-034,wyr-035,wyr-024,wyr-032
+4	would-you-rather	memories	Zoë 🍍	wyr-035,wyr-036,wyr-024,wyr-032
+4	would-you-rather	future	friday	wyr-017,wyr-039,wyr-041,wyr-037
+4	would-you-rather	future	7	wyr-040,wyr-041,wyr-017,wyr-038
+4	would-you-rather	future	Zoë 🍍	wyr-041,wyr-042,wyr-017,wyr-038
+4	would-you-rather	silly	friday	wyr-002,wyr-033,wyr-045,wyr-008
+4	would-you-rather	silly	7	wyr-043,wyr-045,wyr-002,wyr-014
+4	would-you-rather	silly	Zoë 🍍	wyr-045,wyr-047,wyr-002,wyr-044
+4	would-you-rather	money	friday	wyr-010,wyr-048,wyr-050,wyr-016
+4	would-you-rather	money	7	wyr-049,wyr-050,wyr-010,wyr-040
+4	would-you-rather	money	Zoë 🍍	wyr-050,wyr-051,wyr-010,wyr-040
+4	would-you-rather	entertainment	friday	wyr-022,wyr-045,wyr-053,wyr-052
+4	would-you-rather	entertainment	7	wyr-052,wyr-053,wyr-030,wyr-045
+4	would-you-rather	entertainment	Zoë 🍍	wyr-053,wyr-054,wyr-022,wyr-045
+4	newlywed-game	-	friday	nwg-001,nwg-020,nwg-039,nwg-014
+4	newlywed-game	-	7	nwg-032,nwg-039,nwg-029,nwg-026
+4	newlywed-game	-	Zoë 🍍	nwg-040,nwg-047,nwg-036,nwg-029
+4	newlywed-game	food	friday	nwg-001,nwg-004,nwg-017,nwg-005
+4	newlywed-game	food	7	nwg-005,nwg-006,nwg-002,nwg-003
+4	newlywed-game	food	Zoë 🍍	nwg-006,nwg-017,nwg-001,nwg-003
+4	newlywed-game	travel	friday	nwg-007,nwg-010,nwg-012,nwg-008
+4	newlywed-game	travel	7	nwg-011,nwg-012,nwg-007,nwg-009
+4	newlywed-game	travel	Zoë 🍍	nwg-012,nwg-041,nwg-007,nwg-009
+4	newlywed-game	home	friday	nwg-005,nwg-015,nwg-018,nwg-016
+4	newlywed-game	home	7	nwg-017,nwg-018,nwg-005,nwg-014
+4	newlywed-game	home	Zoë 🍍	nwg-018,nwg-029,nwg-005,nwg-014
+4	newlywed-game	romance	friday	nwg-019,nwg-022,nwg-024,nwg-020
+4	newlywed-game	romance	7	nwg-023,nwg-024,nwg-019,nwg-021
+4	newlywed-game	romance	Zoë 🍍	nwg-024,nwg-034,nwg-019,nwg-021
+4	newlywed-game	habits	friday	nwg-003,nwg-025,nwg-030,nwg-008
+4	newlywed-game	habits	7	nwg-028,nwg-029,nwg-003,nwg-014
+4	newlywed-game	habits	Zoë 🍍	nwg-029,nwg-046,nwg-003,nwg-028
+4	newlywed-game	memories	friday	nwg-006,nwg-032,nwg-035,nwg-009
+4	newlywed-game	memories	7	nwg-033,nwg-035,nwg-034,nwg-020
+4	newlywed-game	memories	Zoë 🍍	nwg-035,nwg-036,nwg-006,nwg-034
+4	newlywed-game	future	friday	nwg-012,nwg-038,nwg-040,nwg-018
+4	newlywed-game	future	7	nwg-039,nwg-040,nwg-012,nwg-037
+4	newlywed-game	future	Zoë 🍍	nwg-040,nwg-041,nwg-012,nwg-037
+4	newlywed-game	silly	friday	nwg-004,nwg-032,nwg-045,nwg-016
+4	newlywed-game	silly	7	nwg-043,nwg-044,nwg-004,nwg-023
+4	newlywed-game	silly	Zoë 🍍	nwg-044,nwg-046,nwg-004,nwg-043
+4	newlywed-game	money	friday	nwg-011,nwg-047,nwg-049,nwg-048
+4	newlywed-game	money	7	nwg-048,nwg-049,nwg-038,nwg-047
+4	newlywed-game	money	Zoë 🍍	nwg-049,nwg-050,nwg-011,nwg-047
+4	newlywed-game	entertainment	friday	nwg-030,nwg-051,nwg-053,nwg-052
+4	newlywed-game	entertainment	7	nwg-052,nwg-053,nwg-045,nwg-051
+4	newlywed-game	entertainment	Zoë 🍍	nwg-053,nwg-054,nwg-030,nwg-051
+4	guess-my-answer	-	friday	gma-001,gma-020,gma-039,gma-014
+4	guess-my-answer	-	7	gma-032,gma-039,gma-029,gma-026
+4	guess-my-answer	-	Zoë 🍍	gma-040,gma-047,gma-036,gma-029
+4	guess-my-answer	food	friday	gma-001,gma-004,gma-030,gma-005
+4	guess-my-answer	food	7	gma-006,gma-030,gma-001,gma-003
+4	guess-my-answer	food	Zoë 🍍	gma-030,gma-046,gma-001,gma-003
+4	guess-my-answer	travel	friday	gma-006,gma-009,gma-012,gma-010
+4	guess-my-answer	travel	7	gma-010,gma-011,gma-007,gma-008
+4	guess-my-answer	travel	Zoë 🍍	gma-011,gma-012,gma-006,gma-008
+4	guess-my-answer	home	friday	gma-013,gma-016,gma-018,gma-014
+4	guess-my-answer	home	7	gma-017,gma-018,gma-013,gma-015
+4	guess-my-answer	home	Zoë 🍍	gma-018,gma-053,gma-013,gma-015
+4	guess-my-answer	romance	friday	gma-011,gma-021,gma-024,gma-022
+4	guess-my-answer	romance	7	gma-022,gma-023,gma-019,gma-020
+4	guess-my-answer	romance	Zoë 🍍	gma-023,gma-024,gma-011,gma-020
+4	guess-my-answer	habits	friday	gma-005,gma-025,gma-028,gma-026
+4	guess-my-answer	habits	7	gma-027,gma-028,gma-005,gma-015
+4	guess-my-answer	habits	Zoë 🍍	gma-028,gma-029,gma-005,gma-015
+4	guess-my-answer	memories	friday	gma-003,gma-031,gma-034,gma-032
+4	guess-my-answer	memories	7	gma-033,gma-034,gma-003,gma-024
+4	guess-my-answer	memories	Zoë 🍍	gma-034,gma-035,gma-003,gma-024
+4	guess-my-answer	future	friday	gma-017,gma-038,gma-040,gma-039
+4	guess-my-answer	future	7	gma-039,gma-040,gma-037,gma-038
+4	guess-my-answer	future	Zoë 🍍	gma-040,gma-041,gma-017,gma-038
+4	guess-my-answer	silly	friday	gma-004,gma-033,gma-045,gma-010
+4	guess-my-answer	silly	7	gma-043,gma-045,gma-004,gma-042
+4	guess-my-answer	silly	Zoë 🍍	gma-045,gma-049,gma-044,gma-043
+4	guess-my-answer	money	friday	gma-018,gma-047,gma-049,gma-048
+4	guess-my-answer	money	7	gma-048,gma-049,gma-036,gma-047
+4	guess-my-answer	money	Zoë 🍍	gma-049,gma-050,gma-018,gma-047
+4	guess-my-answer	entertainment	friday	gma-023,gma-051,gma-053,gma-052
+4	guess-my-answer	entertainment	7	gma-052,gma-053,gma-034,gma-051
+4	guess-my-answer	entertainment	Zoë 🍍	gma-053,gma-054,gma-023,gma-051
+1	-	-	0	nwg-026
+1	-	-	1	gma-027
+1	-	-	2	gma-004
+1	-	-	3	gma-040
+1	-	-	4	wyr-005
+1	-	-	5	wyr-034
+1	-	-	6	wyr-005
+1	-	-	7	nwg-042
+1	-	-	8	nwg-039
+1	-	-	9	wyr-017
+1	-	-	10	gma-053
+1	-	-	11	wyr-050
+1	-	-	12	wyr-003
+1	-	-	13	nwg-031
+1	-	-	14	gma-041
+1	-	-	15	gma-016
+1	-	-	16	nwg-042
+1	-	-	17	gma-024
+1	-	-	18	gma-018
+1	-	-	19	nwg-022
+1	-	-	20	nwg-053
+1	-	-	21	gma-028
+1	-	-	22	nwg-002
+1	-	-	23	gma-014
+1	-	-	24	gma-035
+1	-	-	25	gma-007
+1	-	-	26	nwg-049
+1	-	-	27	gma-034
+1	-	-	28	nwg-044
+1	-	-	29	wyr-030
+1	-	-	30	gma-013
+1	-	-	31	gma-049
+1	-	-	32	wyr-037
+1	-	-	33	wyr-022
+1	-	-	34	nwg-012
+1	-	-	35	nwg-045
+1	-	-	36	wyr-014
+1	-	-	37	nwg-012
+1	-	-	38	nwg-022
+1	-	-	39	gma-046
+1	-	-	40	gma-050
+1	-	-	41	nwg-002
+1	-	-	42	wyr-050
+1	-	-	43	gma-037
+1	-	-	44	gma-034
+1	-	-	45	nwg-041
+1	-	-	46	nwg-050
+1	-	-	47	gma-032
+1	-	-	48	nwg-053
+1	-	-	49	wyr-004
+1	-	-	50	nwg-026
+1	-	-	51	gma-054
+1	-	-	52	nwg-047
+1	-	-	53	nwg-025
+1	-	-	54	wyr-025
+1	-	-	55	wyr-052
+1	-	-	56	gma-033
+1	-	-	57	gma-008
+1	-	-	58	wyr-019
+1	-	-	59	wyr-031
+1	-	-	60	nwg-028
+1	-	-	61	nwg-038
+1	-	-	62	wyr-023
+1	-	-	63	nwg-054
+1	-	-	64	wyr-048
+1	-	-	65	wyr-045
+1	-	-	66	wyr-015
+1	-	-	67	wyr-043
+1	-	-	68	wyr-019
+1	-	-	69	wyr-023
+1	-	-	70	gma-019
+1	-	-	71	gma-041
+1	-	-	72	wyr-029
+1	-	-	73	gma-042
+1	-	-	74	gma-027
+1	-	-	75	nwg-019
+1	-	-	76	gma-001
+1	-	-	77	wyr-037
+1	-	-	78	wyr-042
+1	-	-	79	nwg-033
+1	-	-	80	nwg-041
+1	-	-	81	gma-033
+1	-	-	82	nwg-033
+1	-	-	83	nwg-010
+1	-	-	84	gma-022
+1	-	-	85	nwg-041
+1	-	-	86	wyr-048
+1	-	-	87	nwg-005
+1	-	-	88	wyr-016
+1	-	-	89	gma-034
+1	-	-	90	nwg-038
+1	-	-	91	wyr-027
+1	-	-	92	nwg-041
+1	-	-	93	gma-050
+1	-	-	94	nwg-023
+1	-	-	95	wyr-023
+1	-	-	96	wyr-037
+1	-	-	97	wyr-015
+1	-	-	98	nwg-032
+1	-	-	99	nwg-035
+1000	-	-		nwg-046,nwg-027,gma-018,nwg-015,gma-025,wyr-014,gma-041,wyr-038,gma-036,nwg-040,nwg-024,wyr-050,wyr-045,nwg-028,nwg-003,nwg-043,gma-051,nwg-054,gma-054,nwg-012,gma-019,gma-005,gma-050,wyr-020,wyr-053,wyr-029,wyr-037,gma-002,gma-011,wyr-001,wyr-035,wyr-048,wyr-040,wyr-051,wyr-002,gma-048,wyr-007,nwg-011,nwg-038,wyr-024,gma-053,nwg-039,gma-031,gma-033,gma-037,gma-013,nwg-053,gma-009,nwg-004,nwg-052,wyr-010,gma-029,gma-006,nwg-029,gma-042,gma-007,gma-052,wyr-017,gma-043,gma-008,wyr-031,wyr-033,wyr-049,nwg-016,nwg-037,gma-040,nwg-050,wyr-008,wyr-028,gma-015,nwg-001,gma-032,nwg-013,wyr-004,nwg-007,nwg-047,gma-017,gma-044,nwg-014,nwg-002,wyr-043,wyr-021,nwg-010,nwg-035,wyr-009,wyr-018,nwg-041,nwg-019,wyr-030,wyr-015,nwg-042,nwg-021,gma-026,gma-001,wyr-003,gma-023,wyr-005,gma-039,wyr-022,wyr-025,nwg-006,gma-049,nwg-049,wyr-041,wyr-013,wyr-032,gma-027,gma-022,nwg-005,nwg-025,nwg-023,nwg-018,nwg-048,nwg-022,wyr-039,nwg-032,wyr-036,wyr-026,nwg-045,gma-035,wyr-016,gma-046,wyr-054,gma-034,wyr-023,gma-045,nwg-051,wyr-052,wyr-011,wyr-012,nwg-034,gma-016,nwg-030,gma-030,nwg-033,wyr-027,wyr-042,nwg-008,wyr-044,gma-028,gma-004,wyr-047,wyr-034,gma-038,gma-020,gma-014,nwg-009,gma-021,nwg-020,nwg-031,nwg-026,gma-024,gma-010,wyr-019,nwg-044,nwg-036,gma-003,wyr-006,nwg-017,gma-012,wyr-046,gma-047
+1000	-	-	whole deck	wyr-002,gma-001,nwg-004,wyr-013,gma-043,gma-045,gma-023,gma-031,wyr-034,wyr-004,gma-007,nwg-046,wyr-049,gma-017,wyr-033,wyr-051,wyr-005,wyr-003,gma-009,gma-018,gma-052,wyr-015,nwg-017,wyr-037,gma-044,wyr-050,nwg-049,nwg-005,gma-047,wyr-012,gma-015,gma-050,wyr-020,gma-049,wyr-001,nwg-011,nwg-032,nwg-054,wyr-043,wyr-022,gma-033,wyr-014,gma-025,gma-046,nwg-034,nwg-028,gma-030,nwg-002,nwg-029,nwg-030,nwg-001,nwg-018,nwg-053,gma-041,gma-024,nwg-045,wyr-054,wyr-028,wyr-026,wyr-053,nwg-047,nwg-026,nwg-036,gma-039,gma-035,gma-019,nwg-022,wyr-007,gma-036,gma-012,wyr-047,nwg-019,nwg-050,nwg-015,nwg-044,wyr-016,gma-002,wyr-038,nwg-025,wyr-008,wyr-017,nwg-027,wyr-039,nwg-038,gma-029,gma-054,nwg-041,wyr-021,nwg-007,wyr-044,gma-005,wyr-032,gma-037,gma-048,nwg-010,gma-022,wyr-009,gma-013,wyr-035,nwg-003,nwg-014,wyr-029,nwg-012,gma-053,wyr-046,nwg-020,wyr-031,wyr-041,wyr-042,wyr-010,nwg-021,nwg-051,wyr-006,nwg-052,gma-026,nwg-006,wyr-011,wyr-027,gma-034,gma-042,wyr-018,gma-006,nwg-008,wyr-025,gma-003,gma-021,gma-027,wyr-024,nwg-048,nwg-031,nwg-033,wyr-045,wyr-048,nwg-042,gma-028,nwg-043,nwg-013,nwg-040,nwg-023,wyr-023,gma-010,gma-040,nwg-016,gma-004,wyr-052,nwg-035,wyr-040,gma-008,gma-038,wyr-019,nwg-039,gma-051,gma-020,gma-032,nwg-024,nwg-037,gma-011,gma-014,nwg-009,wyr-036,wyr-030,gma-016
+1000	-	-	日本語	wyr-033,gma-012,nwg-016,wyr-052,wyr-046,nwg-021,wyr-028,nwg-034,gma-034,wyr-012,wyr-007,gma-017,wyr-020,wyr-010,gma-043,nwg-017,nwg-053,gma-014,wyr-005,nwg-006,nwg-047,nwg-011,nwg-037,wyr-014,nwg-030,wyr-019,nwg-052,gma-002,nwg-033,wyr-025,wyr-047,gma-033,wyr-027,nwg-044,wyr-015,wyr-006,nwg-008,nwg-009,gma-023,gma-008,gma-010,nwg-023,nwg-004,gma-029,gma-022,gma-015,nwg-005,wyr-036,nwg-048,wyr-044,wyr-022,nwg-013,nwg-027,gma-007,gma-020,gma-040,wyr-011,gma-016,wyr-001,nwg-035,nwg-024,nwg-026,nwg-041,gma-027,nwg-025,wyr-018,wyr-013,gma-044,nwg-038,nwg-031,nwg-001,wyr-003,nwg-049,nwg-010,gma-042,nwg-032,nwg-018,gma-001,gma-036,wyr-009,nwg-029,gma-039,gma-003,gma-011,nwg-054,wyr-023,gma-053,wyr-017,gma-006,gma-054,nwg-012,nwg-003,nwg-022,nwg-045,gma-021,gma-025,wyr-029,wyr-051,nwg-028,gma-035,gma-018,nwg-020,wyr-039,wyr-041,wyr-048,wyr-004,nwg-046,wyr-026,wyr-037,wyr-032,nwg-019,wyr-024,gma-051,gma-048,wyr-031,nwg-040,wyr-042,nwg-039,gma-041,nwg-015,wyr-049,gma-032,gma-045,gma-028,wyr-053,nwg-043,gma-037,wyr-021,wyr-038,wyr-035,nwg-002,wyr-045,nwg-051,nwg-036,gma-052,wyr-043,wyr-002,gma-031,gma-046,wyr-040,nwg-007,gma-013,gma-019,wyr-016,gma-047,wyr-054,gma-049,gma-038,nwg-050,gma-030,wyr-050,gma-009,wyr-008,nwg-042,gma-005,nwg-014,gma-004,wyr-030,gma-026,wyr-034,gma-024,gma-050
+1000	-	-	-1	nwg-022,nwg-037,wyr-010,nwg-034,gma-026,nwg-025,gma-002,gma-039,nwg-041,wyr-011,gma-037,nwg-018,gma-033,nwg-013,gma-036,wyr-020,gma-044,wyr-021,gma-027,gma-050,wyr-036,nwg-010,gma-048,wyr-054,gma-023,gma-029,nwg-048,wyr-016,nwg-040,wyr-022,gma-038,nwg-054,nwg-038,wyr-029,wyr-005,nwg-036,gma-013,wyr-004,gma-034,wyr-052,nwg-026,nwg-011,nwg-001,wyr-018,wyr-013,nwg-035,wyr-044,wyr-035,nwg-030,gma-010,wyr-033,gma-025,gma-018,nwg-033,gma-015,wyr-003,gma-042,wyr-024,wyr-041,gma-003,nwg-012,nwg-021,wyr-009,gma-016,nwg-008,nwg-016,wyr-023,nwg-052,gma-020,gma-031,wyr-012,wyr-040,gma-001,wyr-006,nwg-031,gma-024,wyr-001,wyr-051,nwg-024,gma-041,gma-019,gma-004,nwg-032,nwg-014,gma-040,nwg-019,gma-007,wyr-032,wyr-030,wyr-002,gma-047,wyr-028,wyr-014,gma-006,gma-032,wyr-039,nwg-004,wyr-026,wyr-027,nwg-002,wyr-025,wyr-045,nwg-043,nwg-050,gma-021,gma-011,nwg-028,nwg-015,nwg-023,nwg-027,gma-017,wyr-015,nwg-006,gma-035,gma-052,wyr-047,wyr-042,nwg-007,nwg-005,gma-045,gma-053,wyr-046,wyr-007,nwg-047,nwg-044,gma-012,gma-054,wyr-017,wyr-050,nwg-053,wyr-038,wyr-034,wyr-031,gma-014,gma-030,wyr-008,nwg-039,gma-008,gma-046,gma-043,nwg-051,gma-022,gma-051,nwg-029,nwg-042,nwg-045,nwg-046,gma-049,gma-005,wyr-048,nwg-049,gma-028,gma-009,wyr-019,nwg-020,wyr-053,wyr-049,nwg-009,nwg-017,wyr-043,wyr-037,nwg-003

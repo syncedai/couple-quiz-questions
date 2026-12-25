@@ -1,0 +1,16 @@
+[package]
+name = "couple-quiz-questions"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "A deck of 162 original quiz questions for couples (would-you-rather, newlywed game, guess my answer) with a seeded picker."
+license = "MIT"
+homepage = "https://syncedai.app/"
+repository = "https://github.com/syncedai/couple-quiz-questions"
+documentation = "https://docs.rs/couple-quiz-questions"
+readme = "README.md"
+keywords = ["couples", "quiz", "would-you-rather", "newlywed-game", "party-game"]
+categories = ["games"]
+include = ["/src", "/README.md", "/LICENSE"]
+
+[dependencies]
