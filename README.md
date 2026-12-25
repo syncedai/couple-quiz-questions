@@ -99,6 +99,16 @@ Output (JSON, as text):
 }
 ```
 
+## Use with pi
+
+Game night in the terminal: [pi](https://pi.dev) can load the deck as an extension.
+
+```sh
+pi install npm:couple-quiz-questions
+```
+
+Then type something like "deal us three newlywed-game cards about food". pi calls `get_couple_question`, which takes the same four inputs as the table above, and reads you the cards it gets back.
+
 ## License
 
 MIT. The questions were written for this package and are covered by the same license.

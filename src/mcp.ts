@@ -4,7 +4,7 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 import { z } from "zod";
 import { CATEGORIES, QUESTION_TYPES, pickQuestions } from "./index.js";
 
-const server = new McpServer({ name: "couple-quiz-questions", version: "0.1.0" });
+const server = new McpServer({ name: "couple-quiz-questions", version: "0.2.0" });
 
 server.registerTool(
   "get_couple_question",

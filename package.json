@@ -1,7 +1,7 @@
 {
   "name": "couple-quiz-questions",
   "mcpName": "app.syncedai/couple-quiz-questions",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "A tagged deck of original couple quiz questions (would-you-rather, newlywed game, guess my answer) with a seeded random picker and an MCP server.",
   "license": "MIT",
   "homepage": "https://syncedai.app/",
@@ -20,7 +20,8 @@
     "newlywed-game",
     "party-game",
     "mcp",
-    "mcp-server"
+    "mcp-server",
+    "pi-package"
   ],
   "type": "module",
   "types": "./dist/index.d.ts",
@@ -32,6 +33,11 @@
   },
   "bin": {
     "couple-quiz-questions": "dist/mcp.js"
+  },
+  "pi": {
+    "extensions": [
+      "./dist/pi.js"
+    ]
   },
   "files": [
     "dist",
